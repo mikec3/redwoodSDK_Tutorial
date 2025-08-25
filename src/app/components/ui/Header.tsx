@@ -20,7 +20,7 @@ export const Header = () => {
       {/* right side */}
       <nav>
         <ul className="flex items-center gap-7">
-            <li><a href="#">Settings</a></li>
+            <li><a href="#">Account</a></li>
             <li><a href={link("/user/logout")}>Logout</a></li>
             <li>
                 <Avatar>
